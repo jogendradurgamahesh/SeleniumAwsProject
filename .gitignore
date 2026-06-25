@@ -1,0 +1,25 @@
+# Maven
+target/
+*.class
+
+# Test output (generated at runtime)
+test-output/
+screenshots/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Logs
+*.log

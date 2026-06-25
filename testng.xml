@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Selenium AWS Demo Suite" verbose="1" parallel="none">
+
+    <parameter name="browser" value="chrome"/>
+  
+
+    <listeners>
+        <listener class-name="utils.ExtentReportListener"/>
+    </listeners>
+
+    <test name="Google Search Tests">
+        <classes>
+            <class name="tests.GoogleSearchTest"/>
+        </classes>
+    </test>
+
+    <test name="DemoQA Form Tests">
+        <classes>
+            <class name="tests.DemoQAFormTest"/>
+        </classes>
+    </test>
+
+    <test name="Wikipedia Tests">
+        <classes>
+            <class name="tests.WikipediaTest"/>
+        </classes>
+    </test>
+
+</suite>
